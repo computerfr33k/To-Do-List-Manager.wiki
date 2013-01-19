@@ -2,3 +2,6 @@
 ### Windows:
 * MSVC2010 - [http://www.computerfr33k.com/wp-content/uploads/2013/01/To-Do-List-Manager-MSVC2010-Windows.zip](http://www.computerfr33k.com/wp-content/uploads/2013/01/To-Do-List-Manager-MSVC2010-Windows.zip)
 * MinGW - [http://www.computerfr33k.com/wp-content/uploads/2013/01/To-Do-List-Manager-MinGW-Windows.zip](http://www.computerfr33k.com/wp-content/uploads/2013/01/To-Do-List-Manager-MinGW-Windows.zip)
+
+### Dependencies:
+MSVC2010 Redistributable Download [Here](http://www.microsoft.com/en-us/download/details.aspx?id=5555)
