@@ -1,6 +1,6 @@
 ## Version 0.2 Alpha
 ### Windows:
-* MSVC2010 Build - [http://www.computerfr33k.com/wp-content/uploads/2013/01/To-Do-List-Manager-Windows-Version0_2.zip](http://www.computerfr33k.com/wp-content/uploads/2013/01/To-Do-List-Manager-Windows-Version0_2.zip)
+* MSVC2010 Build - [http://www.computerfr33k.com/wp-content/uploads/2013/01/To-Do-List-Manager-Windows-Version-0_2.zip](http://www.computerfr33k.com/wp-content/uploads/2013/01/To-Do-List-Manager-Windows-Version-0_2.zip)
 * MinGW Build - Coming Soon...
 
 ## Version 0.1 Alpha
