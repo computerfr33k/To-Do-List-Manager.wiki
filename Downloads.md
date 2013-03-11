@@ -1,4 +1,4 @@
-## Version 0.2 Alpha
+## Version 0.3 Alpha
 ### Windows:
 [http://www.computerfr33k.com/wp-content/uploads/2013/03/to-do-list-manager-0.3-setup.exe](http://www.computerfr33k.com/wp-content/uploads/2013/03/to-do-list-manager-0.3-setup.exe)
 
